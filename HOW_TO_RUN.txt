@@ -1,0 +1,30 @@
+======================================================================
+HOW TO RUN THE PCA PROJECT
+======================================================================
+
+1. PREREQUISITES
+   Ensure you have Python installed (version 3.8 or higher recommended).
+
+2. INSTALL DEPENDENCIES
+   Open a terminal/command prompt in this folder and run:
+   
+       pip install -r requirements.txt
+
+3. RUN THE PROJECT
+   Execute the main script:
+
+       python pca_project_complete.py
+       # OR if that fails on Windows:
+       py pca_project_complete.py
+
+4. OUTPUTS
+   The script will generate:
+   - pca_analysis_complete.png (Visualizations)
+   - pca_analysis_report.txt   (Summary Report)
+   - *.csv files              (Detailed metrics and data)
+
+======================================================================
+TROUBLESHOOTING
+======================================================================
+- If you get a "ModuleNotFoundError", ensure you ran step 2.
+- If you see "python not found", try using "py" or "python3" instead.

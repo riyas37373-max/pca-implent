@@ -1,0 +1,28 @@
+=== PCA ANALYSIS REPORT ===
+DATA SUMMARY:
+- Samples: 500
+- Original features: 12
+- Reduced features: 2
+- Dimensionality reduction: 83.3%
+
+CUSTOM PCA RESULTS:
+- PC1 explained variance: 0.4506
+- PC2 explained variance: 0.1412
+- Combined variance ratio: 0.5919 (59.19%)
+
+SKLEARN PCA RESULTS:
+- PC1 explained variance: 0.4506
+- PC2 explained variance: 0.1412
+- Combined variance ratio: 0.5919 (59.19%)
+
+COMPARISON METRICS:
+- Component correlation: 1.0000
+- Projection difference (L2): 2.6017e-14
+
+INTERPRETATION:
+- Custom implementation closely matches scikit-learn (see metrics above).
+- Use more components to increase retained variance as needed.
+
+RECOMMENDATIONS:
+- For 90% variance retention: increase components until cumulative ratio >= 0.90.
+- For visualization: 2 components are often sufficient.
